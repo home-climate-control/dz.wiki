@@ -8,4 +8,4 @@ Main project site is located at http://www.homeclimatecontrol.com/
 
 Everything else is here, on GitHub.
 
-Legacy project site is at https://code.google.com/p/diy-zoning/, will be migrated here before [http://google-opensource.blogspot.com/2015/03/farewell-to-google-code.html Google Code sunset].
+Legacy project site is at https://code.google.com/p/diy-zoning/, will be migrated here before [Google Code sunset](http://google-opensource.blogspot.com/2015/03/farewell-to-google-code.html).
