@@ -1,0 +1,7 @@
+# DZ3 Configuration Guide
+For the crash course on DZ configuration, please refer to the official [DZ3 Configuration Guide](http://www.homeclimatecontrol.com/configuration-guide).
+
+The same page contains the [DZ3 Scheduler Bootstrap Configuration Guide](http://www.homeclimatecontrol.com/configuration-guide) - please note, though, that this configuration describes the standalone scheduler configuration, not more advanced scheduler integrated with Google Calendar, which is described in main configuration guide.
+
+# When in doubt, use Spring
+If you feel gaps in above documents, you're probably right. Go take a look at the source code and apply common sense and [Spring IoC container](http://docs.spring.io/spring/docs/2.5.x/reference/beans.html) configuration guidelines, and you're likely to enable advanced functionality that is present, but not yet documented.
