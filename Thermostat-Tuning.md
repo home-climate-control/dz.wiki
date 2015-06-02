@@ -30,7 +30,7 @@ This one is simple.
 # Hysteresis, a.k.a. Temperature Swing
 
  * Decrease `P` to make the swing wider. This is good for your unit (less start/stops = longer unit ilfe, higher runtime = higher efficiency), but bad for comfort.
- * Increase `P` to make the swing narrower. Bad for your unit, good for your comfort. Remember, though, **the price is high** - your unit life, and, even more importantly, your electric bill (due to less efficient operation (see [HVAC short cycling](http://www.google.com/search?q=hvac+short+cycling)).
+ * Increase `P` to make the swing narrower. Bad for your unit, good for your comfort. Remember, though, **the price is high** - your unit life, and, even more importantly, your electric bill (due to less efficient operation (see [HVAC short cycling](http://www.google.com/search?q=hvac+short+cycling))).
 
 # Size Does Matter
 
