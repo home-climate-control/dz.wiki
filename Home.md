@@ -2,7 +2,7 @@ Create as many climates in your home as you never thought imaginable. Control te
 
 Supported data sources: 1-Wire and XBee devices, lm_sensors and anything that can be read as a shell command output.
 
-Supported actuators: anything based on servo controllers, pure A/C, heat pumps, boilers, humidifiers, dehumidifiers, XBee devices. And, coffee machines.
+Supported actuators: anything based on servo controllers, pure A/C, heat pumps, boilers, humidifiers, dehumidifiers, XBee devices. And, [coffee machines](https://plus.google.com/b/107350217573335215299/+Homeclimatecontrol/posts/ZjecXp6XoPe).
 
 Main project site is located at http://www.homeclimatecontrol.com/
 
