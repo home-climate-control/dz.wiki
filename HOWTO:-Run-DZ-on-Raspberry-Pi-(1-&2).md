@@ -3,6 +3,7 @@ _(Work in progress, subject to minute changes)_
 ## Prerequisites
 * Raspberry Pi B+ or Pi 2. Model A hasn't been tested, and will probably not be powerful enough.
 * 8GB SD card will be sufficient, though they're so cheap these days, you'd probably want to get a 16G just for the peace of mind.
+* [Raspbian](https://www.raspberrypi.org/downloads/). Will probably work on other distributions, but I haven't tested any.
 
 ## Shell script to pull it all
 
