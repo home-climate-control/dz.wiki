@@ -55,3 +55,5 @@ This is how much space it takes (I'm using a 16G SD card):
     tmpfs           5.0M     0  5.0M   0% /run/lock
     tmpfs           186M     0  186M   0% /run/shm
     /dev/mmcblk0p1   56M   19M   37M  34% /boot
+
+Now that it's built, you can [run it](https://github.com/home-climate-control/dz/wiki/HOWTO:-Run-DZ-on-Raspberry-Pi).
