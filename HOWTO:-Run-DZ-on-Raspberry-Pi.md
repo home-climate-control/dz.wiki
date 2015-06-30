@@ -26,6 +26,7 @@ Now, copy the scripts from [dz3-shell](https://github.com/home-climate-control/d
 * `dz-jconsole`
 * `dz-runner`
 * `dz_graph_temperature.v2`
+* `pack-and-clear-logs`
 * `raise_priority`
 * `take-memory-dump`
 * `take-thread-stack-dump`
@@ -61,6 +62,10 @@ Now, apply the following diff to `dz-runner` (this will use the development clas
 
 At this point, DZ should run. However, you will now have to provide your own configuration.
 Please proceed to [DZ Configuration Guide](http://www.homeclimatecontrol.com/configuration-guide).
+
+## Take care of logs
+
+Logs can take a lot of space, especially with debug enabled. Add the [pack-and-clear-logs](https://github.com/home-climate-control/dz/blob/master/dz3-shell/pack-and-clear-logs) script to your crontab.
 
 ## Need help?
 
