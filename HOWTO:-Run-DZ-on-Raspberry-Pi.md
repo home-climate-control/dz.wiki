@@ -1,0 +1,62 @@
+## Prerequisites
+* [Build DZ on Raspberry Pi](https://github.com/home-climate-control/dz/wiki/HOWTO%3A-Build-DZ-on-Raspberry-Pi/)
+
+## Install required tools
+
+* `sudo apt-get install rrdtool`
+* `sudo apt-get install librxtx-java`
+
+## Install optional tools
+
+* `sudo apt-get install munin-node` (you'll have to configure it with your other hosts)
+
+## Create the directory tree to run DZ in
+
+* `mkdir $HOME/dz` #or whatever else you want to call it
+* `export DZ=$HOME/dz`
+* `mkdir $DZ/conf`# All configuration will go here
+* `mkdir $DZ/rrd`# RRDTool created databases will go here
+
+## Copy scripts
+
+Now, copy the scripts from [dz3-shell](https://github.com/home-climate-control/dz/tree/master/dz3-shell) tree here:
+
+* `classpath-dev`
+* `dz-jconsole`
+* `dz-runner`
+* `dz_graph_temperature.v2`
+* `raise_priority`
+* `take-memory-dump`
+* `take-thread-stack-dump`
+
+Now, apply the following diff to `dz-runner` (this will use the development classes compiled in the [previous step](https://github.com/home-climate-control/dz/wiki/HOWTO:-Build-DZ-on-Raspberry-Pi)):
+
+    diff --git a/dz3-shell/dz-runner b/dz3-shell/dz-runner
+    index b4cd52b..11402a0 100755
+    --- a/dz3-shell/dz-runner
+    +++ b/dz3-shell/dz-runner
+    @@ -4,12 +4,12 @@ export BASENAME=`dirname $0`
+ 
+     # Following line should be uncommented if you want to run the distribution code
+ 
+    -. ${BASENAME}/classpath
+    +#. ${BASENAME}/classpath
+ 
+     # Following line should be uncommented if you want to run the code produced locally on your box
+     # by Maven build
+ 
+    -#. ${BASENAME}/classpath-dev
+    +. ${BASENAME}/classpath-dev
+ 
+     # Comment out the next line if DZ blows out of memory for you - and don't forget to file a bug report.
+     # See http://diy-zoning.blogspot.com/2010/01/memory-leak-hunt-aftermath.html for details
+
+## Copy the sample configuration
+
+* `conf/log4j.xml`
+* `conf/core-instrumentation.xml`
+
+## Configure
+
+At this point, DZ should run. However, you will now have to provide your own configuration.
+Please proceed to [DZ Configuration Guide](http://www.homeclimatecontrol.com/configuration-guide).
