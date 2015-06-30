@@ -9,6 +9,7 @@
 ## Install optional tools
 
 * `sudo apt-get install munin-node` (you'll have to configure it with your other hosts)
+* `sudo apt-get install tightvncserver` (faster to run the Swing console than X Server forwarding)
 
 ## Create the directory tree to run DZ in
 
