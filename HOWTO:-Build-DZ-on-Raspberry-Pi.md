@@ -39,7 +39,7 @@ This script will pull all components from their repositories and build them.
     # If you're inclined to run this with tests, either install a browser that works
     # (Midori works for me, sometimes), or follow these instructions:
     # https://github.com/home-climate-control/dz/wiki/HOWTO:-Google-calendar-on-headless-system
-    (cd dz && mvn install -Dmaven.test.skip)
+    (cd dz/dz3-master && mvn install -Dmaven.test.skip)
 
 
 Voila! DZ is installed into local Maven repository (`$HOME/.m2/repository), along with all necessary dependencies.
