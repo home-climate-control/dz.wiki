@@ -5,7 +5,7 @@
 **A:** Haven't tried, probably yes.
 
 **Q:** Will DZ run on Raspberry Pi Model B+?  
-**A:** Yes, it runs reliably. However, even though it runs just fine, it's painfully slow to tinker with - forget running anything over X11, it'll take minutes to just refresh the screen once. JMX control is out of question if JConsole is started on Pi itself, and remote invocation still needs to be figured out.
+**A:** Yes, it runs reliably. However, even though it runs just fine, it's painfully slow to tinker with - forget running anything over X11, it'll take minutes to just refresh the screen once. For this reason, JMX control is out of question if JConsole is started on Pi itself, and remote invocation still needs to be figured out.
 
 **Q:** Will DZ run on Raspberry Pi 2 Model B?  
 **A:** Absolutely. It runs comfortably with full configuration, including RRD databases and JMX. Haven't tested the Swing Console yet, though.
