@@ -60,3 +60,7 @@ Now, apply the following diff to `dz-runner` (this will use the development clas
 
 At this point, DZ should run. However, you will now have to provide your own configuration.
 Please proceed to [DZ Configuration Guide](http://www.homeclimatecontrol.com/configuration-guide).
+
+## Need help?
+
+There's a lot of people that are already using DZ and will be willing to help at [Home Climate Control forum](https://groups.google.com/forum/#!forum/home-climate-control).
