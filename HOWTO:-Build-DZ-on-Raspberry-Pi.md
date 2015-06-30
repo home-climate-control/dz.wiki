@@ -42,7 +42,7 @@ This script will pull all components from their repositories and build them.
     (cd dz/dz3-master && mvn install -Dmaven.test.skip)
 
 
-Voila! DZ is installed into local Maven repository (`$HOME/.m2/repository), along with all necessary dependencies.
+Voila! DZ is installed into local Maven repository (`$HOME/.m2/repository`), along with all necessary dependencies.
 
 This is how much space it takes (I'm using a 16G SD card):
 
