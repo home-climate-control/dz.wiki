@@ -1,5 +1,3 @@
-_(Work in progress, subject to minute changes)_
-
 ## Prerequisites
 * Raspberry Pi B+ or Pi 2. Model A hasn't been tested, and will probably not be powerful enough.
 * 8GB SD card will be sufficient, though they're so cheap these days, you'd probably want to get a 16G just for the peace of mind.
@@ -56,4 +54,8 @@ This is how much space it takes (I'm using a 16G SD card):
     tmpfs           186M     0  186M   0% /run/shm
     /dev/mmcblk0p1   56M   19M   37M  34% /boot
 
-Now that it's built, you can [run it](https://github.com/home-climate-control/dz/wiki/HOWTO:-Run-DZ-on-Raspberry-Pi).
+Now that it's built, you can run it. Please proceed to [HOWTO: Run DZ on Raspberry Pi](https://github.com/home-climate-control/dz/wiki/HOWTO:-Run-DZ-on-Raspberry-Pi).
+
+## Need help?
+
+There's a lot of people that are already using DZ and will be willing to help at [Home Climate Control forum](https://groups.google.com/forum/#!forum/home-climate-control).
