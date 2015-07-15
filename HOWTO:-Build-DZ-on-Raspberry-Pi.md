@@ -24,7 +24,7 @@ This script will pull all components from their repositories and build them.
     (cd jukebox && mvn install -Dmaven.test.skip)
 
     git clone https://github.com/climategadgets/servomaster
-    (cd servomaster/servomaster-common && mvn install -Dmaven.test.skip)
+    (cd servomaster && mvn install -Dmaven.test.skip)
 
     # Note that you can this skip this test to use the original xbee-api
     # (from https://github.com/andrewrapp/xbee-api). However, it's recommended
