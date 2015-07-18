@@ -15,3 +15,6 @@
 
 **Q:** How do I run DZ on Raspberry Pi?  
 **A:** Here is [HOWTO: Run DZ on Raspberry Pi](https://github.com/home-climate-control/dz/wiki/HOWTO:-Run-DZ-on-Raspberry-Pi).
+
+**Q:** What size SD card is enough?  
+**A:** Fresh system and DZ build take [2.9GB](https://github.com/home-climate-control/dz/wiki/HOWTO%3A-Build-DZ-on-Raspberry-Pi). 4GB would probably be too small, 8GB would be enough ([pack-and-clear-logs](https://github.com/home-climate-control/dz/blob/master/dz3-shell/pack-and-clear-logs) script with default settings stabilizes disk consumption at about 5.4GB), and 16GB would be comfortable.
