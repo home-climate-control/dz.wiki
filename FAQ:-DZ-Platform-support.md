@@ -6,7 +6,7 @@ DZ as a whole can be run on any Linux.
 * Current production box is [Raspberry Pi 2 Model B](https://www.raspberrypi.org/products/raspberry-pi-2-model-b/) (more: [Raspberry Pi FAQ](https://github.com/home-climate-control/dz/wiki/FAQ:-DZ-on-Raspberry-Pi))
 * Will probably build and work on any [Debian](http://www.debian.org/) derivative;
 * Ran on [Fedora 13](https://fedoraproject.org/wiki/F13_one_page_release_notes) until July 2015;
-* Builds on [Fedora 22 Server](https://getfedora.org/en/server/) with OpenJDK 8, runtime verification pending;
+* Builds and runs on [Fedora 22 Server](https://getfedora.org/en/server/) with OpenJDK 8;
 * Hardware and software compatibility tests are pending for [Sheeva Plug](http://en.wikipedia.org/wiki/SheevaPlug) ([Ubuntu 9.04](http://en.wikipedia.org/wiki/Ubuntu_9.04#Ubuntu_9.04_.28Jaunty_Jackalope.29)) and [Guru Plug](http://www.globalscaletechnologies.com/t-guruplugdetails.aspx) ([Debian](http://www.debian.org/)), but they're probably irrelevant by now.
 * [Max OS X](http://en.wikipedia.org/wiki/Mac_OS_X) is also supported.
 
