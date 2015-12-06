@@ -21,3 +21,6 @@
 
 **Q:** What Java runtime needs to be used?  
 **A:** Use Oracle Java 8 (it will get pulled in as a side effect of [building DZ on Raspberry Pi](https://github.com/home-climate-control/dz/wiki/HOWTO:-Build-DZ-on-Raspberry-Pi)). **Do NOT use OpenJDK**, it is known to segfault randomly, sometimes after many hours of uptime.
+
+**Q:** How do I specify which Java runtime to use?  
+**A**: One of ways that work is to add a `export JAVA_HOME=/usr/lib/jvm/jdk-8-oracle-arm-vfp-hflt/` line to `$HOME/.bashrc` (and then run `source $HOME/.bashrc` so it takes effect in the current session).
