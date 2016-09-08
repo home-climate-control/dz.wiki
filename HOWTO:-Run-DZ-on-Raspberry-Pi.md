@@ -65,7 +65,7 @@ Please proceed to [DZ Configuration Guide](http://www.homeclimatecontrol.com/con
 
 ## Take care of logs
 
-Logs can take a lot of space, especially with debug enabled. Add the [pack-and-clear-logs](https://github.com/home-climate-control/dz/blob/master/dz3-shell/pack-and-clear-logs) script to your crontab. Don't forget to set `DZ_HOME` to your location either directly in the script, or in your environment.
+Logs can take a lot of space, especially with debug enabled. Add the [pack-and-clear-logs](https://github.com/home-climate-control/dz/blob/master/dz3-shell/pack-and-clear-logs) script to your [crontab](http://www.unix.com/man-page/all/5/crontab/). Don't forget to set `DZ_HOME` to your location either directly in the script, or in your environment.
 
 ## Need help?
 
