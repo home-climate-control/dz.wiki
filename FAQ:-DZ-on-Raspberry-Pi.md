@@ -10,11 +10,20 @@
 **Q:** Will DZ run on Raspberry Pi 2 Model B?  
 **A:** Absolutely. It runs comfortably with full configuration, including RRD databases and JMX. The best way to run the Swing Console is to use a VNC server, X Server forwarding is much slower.
 
+**Q:** Will DZ run on Raspberry Pi 3 Model B?  
+**A:** Yes. In fact, you can just take an SD card from Pi 2 Model B if you had one working already, plug it into Pi 3, and it will work. However, keep in mind that Pi 3 will run about 10-12°C hotter than Pi 2, and it requires a 2.5A power supply vs. 1.8A for Pi 2, so if heat dissipation at your location is a problem, you may want to use Pi 2 and not Pi 3. Nevertheless, even with ambient temperature reaching 31°C Pi 3 is unlikely to heat above 72°C which is below the temperature slowdown threshold.
+
+**Q:** Should I use Pi 2 or Pi 3?  
+**A:** If you have Pi 2 already, use it. If you have Pi 3 already, use it and see if it overheats (unlikely). If you need to buy one and know you will not use it for anything other than running DZ, consider buying Pi 2 (less heat dissipation, smaller power supply). If you know you'll be experimenting, get a Pi 3 with an adequate power supply.
+
 **Q:** How do I build DZ on Raspberry Pi?  
 **A:** Here is [HOWTO: Build DZ on Raspberry Pi](https://github.com/home-climate-control/dz/wiki/HOWTO%3A-Build-DZ-on-Raspberry-Pi).
 
 **Q:** How do I run DZ on Raspberry Pi?  
 **A:** Here is [HOWTO: Run DZ on Raspberry Pi](https://github.com/home-climate-control/dz/wiki/HOWTO:-Run-DZ-on-Raspberry-Pi).
+
+**Q:** Does it make to overclock Raspberry Pi to run DZ?
+**A:** No.
 
 **Q:** What size SD card is enough?  
 **A:** Fresh system and DZ build take [2.9GB](https://github.com/home-climate-control/dz/wiki/HOWTO%3A-Build-DZ-on-Raspberry-Pi). 4GB would probably be too small, 8GB would be enough ([pack-and-clear-logs](https://github.com/home-climate-control/dz/blob/master/dz3-shell/pack-and-clear-logs) script with default settings stabilizes disk consumption at about 5.4GB), and 16GB would be comfortable.
@@ -24,3 +33,9 @@
 
 **Q:** How do I specify which Java runtime to use?  
 **A**: One of ways that work is to add a `export JAVA_HOME=/usr/lib/jvm/jdk-8-oracle-arm-vfp-hflt/` line to `$HOME/.bashrc` (and then run `source $HOME/.bashrc` so it takes effect in the current session). Another way is to use [alternatives](http://www.unix.com/man-page/all/8/alternatives/) or [galternatives](http://www.unix.com/man-page/debian/1/galternatives/) - this is more permanent, but with system-wide effect.
+
+**Q:** Which distribution is the best to use for DZ?  
+**A:** It shouldn't matter - DZ will run as long as dependencies are satisfied. However, FAQs here will not cover distributions other than Raspbian.
+
+**Q:** Which Raspbian versions DZ runs on?  
+**A:** DZ is known to reliably run on Raspbian 7 (Wheezy) and 8 (Jessie). It is yet unknown whether it runs reliably on Raspbian 9 (Stretch), but there's no indication why it wouldn't.
