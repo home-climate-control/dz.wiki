@@ -62,7 +62,7 @@ From [dz3shell/conf](https://github.com/home-climate-control/dz/tree/master/dz3-
 
 ## Configure
 
-At this point, DZ should run (`cd $DZ && './dz-runner core-instrumentation.xml` - note that the '`conf`' part is missing from the command line). However, you will now have to provide your own configuration.
+At this point, DZ should run (`cd $DZ && ./dz-runner core-instrumentation.xml` - note that the '`conf`' part is missing from the command line). However, you will now have to provide your own configuration.
 Please proceed to [DZ Configuration Guide](http://www.homeclimatecontrol.com/configuration-guide).
 
 ## Take care of logs
