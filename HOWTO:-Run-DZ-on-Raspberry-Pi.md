@@ -20,7 +20,7 @@
 
 ## Copy scripts
 
-Now, copy the scripts from [dz3-shell](https://github.com/home-climate-control/dz/tree/master/dz3-shell) tree here:
+Now, copy the scripts from [dz3-shell](https://github.com/home-climate-control/dz/tree/master/dz3-shell) tree here (to `$DZ`):
 
 * `classpath-dev`
 * `dz-jconsole`
