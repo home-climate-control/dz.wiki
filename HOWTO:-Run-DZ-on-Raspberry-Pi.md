@@ -53,6 +53,8 @@ Now, apply the following diff to `dz-runner` (this will use the development clas
      # Comment out the next line if DZ blows out of memory for you - and don't forget to file a bug report.
      # See http://diy-zoning.blogspot.com/2010/01/memory-leak-hunt-aftermath.html for details
 
+You can do it either by hand (correct three lines), or by saving the above clip to a file and running a [patch(1)](https://linux.die.net/man/1/patch) command.
+
 ## Copy the sample configuration
 
 From [dz3shell/conf](https://github.com/home-climate-control/dz/tree/master/dz3-shell/conf) to `$DZ/conf`:
