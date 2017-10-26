@@ -55,7 +55,7 @@ Now, apply the following diff to `dz-runner` (this will use the development clas
 
 ## Copy the sample configuration
 
-From [dz3shell/conf](https://github.com/home-climate-control/dz/tree/master/dz3-shell/conf):
+From [dz3shell/conf](https://github.com/home-climate-control/dz/tree/master/dz3-shell/conf) to `$DZ/conf`:
 
 * `conf/log4j.xml`
 * `conf/core-instrumentation.xml`
