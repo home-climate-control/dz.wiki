@@ -29,7 +29,7 @@
 **A:** Fresh system and DZ build take [2.9GB](https://github.com/home-climate-control/dz/wiki/HOWTO%3A-Build-DZ-on-Raspberry-Pi). 4GB would probably be too small, 8GB would be enough ([pack-and-clear-logs](https://github.com/home-climate-control/dz/blob/master/dz3-shell/pack-and-clear-logs) script with default settings stabilizes disk consumption at about 5.4GB), and 16GB would be comfortable.
 
 **Q:** What Java runtime needs to be used?  
-**A:** Use Oracle Java 8 (it will get pulled in as a side effect of [building DZ on Raspberry Pi](https://github.com/home-climate-control/dz/wiki/HOWTO:-Build-DZ-on-Raspberry-Pi)). **Do NOT use OpenJDK**, it is known to segfault randomly, sometimes after many hours of uptime, and works about (I kid you not) ten times slower.
+**A:** Use Oracle Java 8 (~it will get pulled in as a side effect of [building DZ on Raspberry Pi](https://github.com/home-climate-control/dz/wiki/HOWTO:-Build-DZ-on-Raspberry-Pi)~ not anymore (as of Raspbian Stretch). **FIXME:** update build script to pull Oracle JDK instead of OpenJDK). **Do NOT use OpenJDK**, it is known to segfault randomly, sometimes after many hours of uptime, and works about (I kid you not) ten times slower.
 
 **Q:** How do I specify which Java runtime to use?  
 **A**: One of ways that work is to add a `export JAVA_HOME=/usr/lib/jvm/jdk-8-oracle-arm-vfp-hflt/` line to `$HOME/.bashrc` (and then run `source $HOME/.bashrc` so it takes effect in the current session). Another way is to use [alternatives](http://www.unix.com/man-page/all/8/alternatives/) or [galternatives](http://www.unix.com/man-page/debian/1/galternatives/) - this is more permanent, but with system-wide effect.
