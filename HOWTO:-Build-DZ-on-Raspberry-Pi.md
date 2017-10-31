@@ -12,7 +12,8 @@ This script will pull all components from their repositories and build them.
     sudo apt-get update && sudo apt-get -y upgrade
 
     # This will pull A LOT. Worry not, there’ll be enough space left on SD card afterwards.
-    sudo apt-get -y install maven
+    sudo apt -y install openjdk-8-jdk
+    sudo apt -y install maven
 
     mkdir dev
     cd dev
