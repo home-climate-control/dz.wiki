@@ -22,7 +22,7 @@
 **Q:** How do I run DZ on Raspberry Pi?  
 **A:** Here is [HOWTO: Run DZ on Raspberry Pi](https://github.com/home-climate-control/dz/wiki/HOWTO:-Run-DZ-on-Raspberry-Pi).
 
-**Q:** Does it make to overclock Raspberry Pi to run DZ?
+**Q:** Does it make sense to overclock Raspberry Pi to run DZ?  
 **A:** No.
 
 **Q:** What size SD card is enough?  
@@ -38,4 +38,7 @@
 **A:** It shouldn't matter - DZ will run as long as dependencies are satisfied. However, FAQs here will not cover distributions other than Raspbian.
 
 **Q:** Which Raspbian versions DZ runs on?  
-**A:** DZ is known to reliably run on Raspbian 7 (Wheezy) and 8 (Jessie). It is yet unknown whether it runs reliably on Raspbian 9 (Stretch), but there's no indication why it wouldn't.
+**A:** DZ is known to reliably run for years on Raspbian 7 (Wheezy) and 8 (Jessie). It is yet unknown whether it runs reliably on Raspbian 9 (Stretch), but there's no indication why it wouldn't.
+
+**Q:** Which Raspbian version should I use to run DZ?  
+**A:** Run it on whatever you currently have. If you don't have anything or are creating a new image, Stretch Lite is the best choice if you have previous UNIX/Raspbian experience, and Stretch Desktop is the best choice if you don't.
