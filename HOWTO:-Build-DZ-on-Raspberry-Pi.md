@@ -17,14 +17,14 @@ This script will pull all components from their repositories and build them.
     sudo apt -y install maven
     sudo apt -y install git
 
-    mkdir dev
+    mkdir -p dev
     cd dev
 
     # Feel free to run Maven with tests enabled, but this will take much more time, and
     # you may need to disable a couple of tests that usually fail on slow systems
 
     git clone https://github.com/climategadgets/jukebox
-    (cd jukebox && mvn install -Dmaven.test.skip)
+    (cd jukebox && git checkout last-6.x && mvn install -Dmaven.test.skip)
 
     git clone https://github.com/climategadgets/servomaster
     (cd servomaster && mvn install -Dmaven.test.skip)
