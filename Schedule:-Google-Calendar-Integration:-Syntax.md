@@ -37,7 +37,7 @@ There is no default for the setpoint.
 
 Default temperature unit is `C` (degrees Celsius).
 
-## Start and end time, recurrence.
+## Start and end time, recurrence
 
 **IMPORTANT:** Period can't cross midnight. This is an ancient design limitation, [comment on issue #5](https://github.com/home-climate-control/dz/issues/5) if this bothers you.
 
