@@ -15,7 +15,9 @@ Title field contains a period name followed by a colon, and several sections, se
 
 String literals `on` and `enabled` mean that the zone is ON during this period. This is the default behavior.
 
-String literals `off` and `disabled` mean that the zone is OFF during this period. You have to explicitly specify this. Setpoint value is ignored for a disabled zone, to make it easier to do one-off edits.
+String literals `off` and `disabled` mean that the zone is OFF during this period. You have to explicitly specify this.
+
+Setpoint value is ignored for a disabled zone, to make it easier to do one-off edits. However, it is still required.
 
 ## Voting
 
