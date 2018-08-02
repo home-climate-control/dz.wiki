@@ -2,6 +2,8 @@
 
 DZ reads the `title` (contains period description), `start`, `end`, `all day`, `recurrence` calendar fields and ignores the rest.
 
+**IMPORTANT:** historically, different calendars are used for heating and cooling, and the heating or cooling mode is set outside of the calendar, so you won't find any mention of it here. This will change in the future. 
+
 # General Syntax
 
 ## Title field
