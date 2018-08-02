@@ -47,13 +47,9 @@ Other than that, self-explanatory.
 
 ## Away: setpoint 32C, not voting
 
-Period name is `Away`
-Setpoint is at 32°C
-Zone will not turn on the HVAC, but setpoint will be satisfied if any other voting zone does
-
-
-***
-For more details, examine [net.sf.dz3.scheduler.gcal.StatuParser](https://github.com/home-climate-control/dz/blob/master/dz3-master/dz3-scheduler-gcal-v3/src/main/java/net/sf/dz3/scheduler/gcal/StatusParser.java).
+Period name is `Away`  
+Setpoint is at 32°C  
+This zone will **not** turn on the HVAC if it calls for heat or cool because it is `non-voting`, but its setpoint will be satisfied if any other voting zone does.
 
 ## Away: setpoint 32, not voting
 
@@ -66,3 +62,13 @@ Same as the above, but the temperature unit is explicitly specified to be degree
 ## Away: setpoint 32, off
 
 Same as the above, but the zone will not participate in HVAC exchange, dampers will stay closed no matter what happens to the rest of the house. This zone will appear grayed out on Swing and mobile consoles.
+
+## Night: setpoint 24
+
+Period name is `Night`  
+Setpoint is at 24°C  
+Zone **will** turn on the HVAC if it calls for heat or cool, and it will be turned off when all other voting zones that it serves are satisfied.
+
+***
+For more details, examine [net.sf.dz3.scheduler.gcal.StatuParser](https://github.com/home-climate-control/dz/blob/master/dz3-master/dz3-scheduler-gcal-v3/src/main/java/net/sf/dz3/scheduler/gcal/StatusParser.java).
+
