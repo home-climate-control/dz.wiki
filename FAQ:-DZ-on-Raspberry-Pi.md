@@ -26,7 +26,10 @@
 **A:** No.
 
 **Q:** What size SD card is enough?  
-**A:** Fresh system and DZ build take [2.9GB](https://github.com/home-climate-control/dz/wiki/HOWTO%3A-Build-DZ-on-Raspberry-Pi). 4GB would probably be too small, 8GB would be enough ([pack-and-clear-logs](https://github.com/home-climate-control/dz/blob/master/dz3-shell/pack-and-clear-logs) script with default settings stabilizes disk consumption at about 5.4GB), and 16GB would be comfortable.
+**A:** Fresh system and DZ build take [2.9GB](https://github.com/home-climate-control/dz/wiki/HOWTO%3A-Build-DZ-on-Raspberry-Pi). 4GB would probably be too small, 8GB would be enough ([pack-and-clear-logs](https://github.com/home-climate-control/dz/blob/master/dz3-shell/pack-and-clear-logs) script with default settings stabilizes disk consumption at about 5.4GB), and 16GB would be comfortable. However, any SD card size below 32GB is no longer practical - price per storage unit is too high.
+
+**Q:** Any recommendations about SD card vendor selection?  
+**A:** SanDisk cards keep dying. Samsung cards keep working. Current SD card of choice is [MB-ME32GA/AM](https://www.amazon.com/gp/product/B06XWN9Q99).
 
 **Q:** What Java runtime needs to be used?  
 **A:** Use Oracle Java 8 (~it will get pulled in as a side effect of [building DZ on Raspberry Pi](https://github.com/home-climate-control/dz/wiki/HOWTO:-Build-DZ-on-Raspberry-Pi)~ not anymore (as of Raspbian Stretch). **FIXME:** update build script to pull Oracle JDK instead of OpenJDK). **Do NOT use OpenJDK**, it is known to segfault randomly, sometimes after many hours of uptime, and works about (I kid you not) ten times slower.
