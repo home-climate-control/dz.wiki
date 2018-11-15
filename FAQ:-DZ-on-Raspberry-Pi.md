@@ -11,10 +11,13 @@
 **A:** Absolutely. It runs comfortably with full configuration, including RRD databases and JMX. The best way to run the Swing Console is to use a VNC server, X Server forwarding is much slower.
 
 **Q:** Will DZ run on Raspberry Pi 3 Model B?  
-**A:** Yes. In fact, you can just take an SD card from Pi 2 Model B if you had one working already, plug it into Pi 3, and it will work. However, keep in mind that Pi 3 will run about 10-12°C hotter than Pi 2, and it requires a 2.5A power supply vs. 1.8A for Pi 2, so if heat dissipation at your location is a problem, you may want to use Pi 2 and not Pi 3. Nevertheless, even with ambient temperature reaching 31°C Pi 3 is unlikely to heat above 72°C which is below the temperature slowdown threshold.
+**A:** Yes. In fact, you can just take an SD card from Pi 2 Model B if you had one working already, plug it into Pi 3B, and it will work. However, keep in mind that Pi 3B will run about 10-12°C hotter than Pi 2, and it requires a 2.5A power supply vs. 1.8A for Pi 2, so if heat dissipation at your location is a problem, you may want to use Pi 2 and not Pi 3B. Nevertheless, even with ambient temperature reaching 31°C Pi 3B is unlikely to heat above 72°C which is below the temperature slowdown threshold.
 
-**Q:** Should I use Pi 2 or Pi 3?  
-**A:** If you have Pi 2 already, use it. If you have Pi 3 already, use it and see if it overheats (unlikely). If you need to buy one and know you will not use it for anything other than running DZ, consider buying Pi 2 (less heat dissipation, smaller power supply). If you know you'll be experimenting, get a Pi 3 with an adequate power supply.
+**Q:** Will DZ run on Raspberry Pi 3 Model A+?  
+**A:** Yes, but not as well as on Pi 3 Model B. Model A+ has half the memory of Model B, and that's the bottleneck for most things Java.
+
+**Q:** Should I use Pi 2 or Pi 3B?  
+**A:** If you have Pi 2 already, use it. If you have Pi 3B already, use it and see if it overheats (unlikely). If you need to buy one and know you will not use it for anything other than running DZ, consider buying Pi 2 (less heat dissipation, smaller power supply). If you know you'll be experimenting, get a Pi 3B with an adequate power supply.
 
 **Q:** How do I build DZ on Raspberry Pi?  
 **A:** Here is [HOWTO: Build DZ on Raspberry Pi](https://github.com/home-climate-control/dz/wiki/HOWTO%3A-Build-DZ-on-Raspberry-Pi).
