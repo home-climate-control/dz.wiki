@@ -24,7 +24,7 @@ This script will pull all components from their repositories and build them.
     # you may need to disable a couple of tests that usually fail on slow systems
 
     git clone https://github.com/climategadgets/jukebox
-    (cd jukebox && git checkout last-6.x && mvn install -Dmaven.test.skip)
+    (cd jukebox && mvn install -Dmaven.test.skip)
 
     git clone https://github.com/climategadgets/servomaster
     (cd servomaster && mvn install -Dmaven.test.skip)
