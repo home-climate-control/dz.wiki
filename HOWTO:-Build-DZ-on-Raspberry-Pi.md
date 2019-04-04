@@ -1,6 +1,6 @@
 ## Prerequisites
-* Raspberry Pi B+ or Pi 2. Model A hasn't been tested, and will probably not be powerful enough.
-* 8GB SD card will be sufficient, though they're so cheap these days, you'd probably want to get a 16G just for the peace of mind.
+* See hardware requirements at [FAQ: DZ on Raspberry Pi](https://github.com/home-climate-control/dz/wiki/FAQ:-DZ-on-Raspberry-Pi).
+* 8GB SD card will be sufficient, though they're so cheap these days, you'd probably want to get a 16GB just for the peace of mind (update: 64GB seems to be the best bang for the buck as of 2019).
 * [Raspbian](https://www.raspberrypi.org/downloads/). Will probably work on other distributions, but I haven't tested any.
 * You will probably want to access this box over the network, so right after you boot the image, run `sudo raspi-config` and enable SSN access (from "Interfacing Options").
 
