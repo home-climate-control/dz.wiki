@@ -64,8 +64,8 @@ From [dz3shell/conf](https://github.com/home-climate-control/dz/tree/master/dz3-
 
 ## Configure
 
-At this point, DZ should run (`cd $DZ && ./dz-runner raspberry-pi.xml` - note that the '`conf`' part is missing from the command line). However, you will now have to provide your own configuration.
-Please proceed to [DZ Configuration Guide](http://www.homeclimatecontrol.com/configuration-guide).
+At this point, DZ should run (`cd $DZ && ./dz-runner raspberry-pi.xml` - note that the '`conf`' part is missing from the command line). This will start the DZ Swing Console with one thermostat reporting Raspberry Pi temperature (as reported by [vcgencmd](https://www.raspberrypi.org/documentation/raspbian/applications/vcgencmd.md)).
+Next step, you'd want to provide your own configuration. Please proceed to [DZ Configuration Guide](http://www.homeclimatecontrol.com/configuration-guide).
 
 ## Take care of logs
 
