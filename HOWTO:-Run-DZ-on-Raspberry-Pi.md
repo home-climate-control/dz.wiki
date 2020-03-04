@@ -59,7 +59,7 @@ You can do it either by hand (correct three lines), or by saving the above clip 
 
 From [dz3shell/conf](https://github.com/home-climate-control/dz/tree/master/dz3-shell/conf) to `$DZ/conf`:
 
-* `conf/log4j.xml`
+* `conf/log4j2.xml`
 * `conf/core-instrumentation.xml`
 
 ## Configure
