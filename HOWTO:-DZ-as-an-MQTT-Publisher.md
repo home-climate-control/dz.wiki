@@ -26,4 +26,4 @@ MQTT configuration is similar to other DZ data sinks (Swing Console, JMX, HttpCo
     </bean> 
 ```
 
-It would be a good idea to form `your_dz_instance_name` in a hierarchical way to allow topic filtering. `/hcc/$instance/` works just fine.
+It would be a good idea to form `your_dz_instance_name` in a hierarchical way to allow topic filtering, and integrating multiple DZ instances with the same MQTT broker. `/hcc/$instance/` works just fine.
