@@ -35,7 +35,7 @@ Add this block to `configuration.yaml`:
 
 ```
 mqtt_eventstream:
-  publish_topic: hass/workshop
+  publish_topic: ${hass_publish_topic}
 
 climate:
   - platform: mqtt
@@ -54,6 +54,8 @@ climate:
     hold_state_template: "{{ value_json.onHold }}"
     temp_step: 0.1
 ```
+
+`${hass_publish_topic}` should be set to the same value as you set `${subscribe_topic}` in DZ configuration. Same goes for `${your_dz_instance_name}`, and `${dz_thermostat_name}`.
 
 After all of the above is done, Home Assistant will have a thermostat
 widget on the home screen which you can use to control a DZ zone.
