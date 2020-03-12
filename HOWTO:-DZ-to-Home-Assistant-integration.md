@@ -82,3 +82,5 @@ Here's what DZ does not, and will not, expose at any integration to any system t
 - Multizone systems (such as DZ) realize that several zones may be controlled by the same HVAC unit, whereas non-multizone aware systems (such as HASS) do not;
 - It would be awkward to allow HVAC units to be turned on or off with no regard to how other zones are commanding them at the moment;
 - It would be somewhere between awkward and catastrophic to issue a mode change command to just one zone, or, even worse, issued different mode commands to different zones served by the same HVAC unit.
+
+Until this restriction is lifted, the only things Home Assistant (and others) will be allowed to control would be just single thermostat properties.
