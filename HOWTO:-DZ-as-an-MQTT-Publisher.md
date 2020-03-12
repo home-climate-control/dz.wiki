@@ -7,10 +7,12 @@ MQTT configuration is similar to other DZ data sinks (Swing Console, JMX, HttpCo
       init-method="activate">
     <!-- Broker host -->
     <constructor-arg index="0" value="${your_mqtt_broker_host}" />
-    <!-- Root topic  -->
+    <!-- Root topic - publish -->
     <constructor-arg index="1" value="${your_dz_instance_name}" />
+    <!-- Root topic - subscribe -->
+    <constructor-arg index="2" value="${subscribe_topic}" />
     <!-- Reported entities -->
-    <constructor-arg index="2" type="java.util.Set">
+    <constructor-arg index="3" type="java.util.Set">
         <set>
             <!-- Throw anything you want in here, if it is not supported,
                  it will log a warning. And you want it supported,
@@ -26,7 +28,9 @@ MQTT configuration is similar to other DZ data sinks (Swing Console, JMX, HttpCo
     </bean> 
 ```
 
-It would be a good idea to form `your_dz_instance_name` in a hierarchical way to allow topic filtering, and integrating multiple DZ instances with the same MQTT broker. `/hcc/$instance/` works just fine.
+It would be a good idea to form `${your_dz_instance_name}` in a hierarchical way to allow topic filtering, and integrating multiple DZ instances with the same MQTT broker. `/hcc/$instance/` works just fine.
+
+`${subscribe_topic}` has no special restrictions, but it would also be a good idea to follow the same naming conventions.
 
 ## What's next?
 
