@@ -1,0 +1,27 @@
+MQTT configuration is similar to other DZ data sinks (Swing Console, JMX, HttpConnector, data loggers) - all you need to do is to add the connector bean to the configuration, and throw in the references to entities you want to publish status of via MQTT. Here's a working example:
+
+```
+<!-- MQTT Connector -->
+<bean id="mqtt-connector"
+      class="net.sf.dz3.view.mqtt.v1.MqttConnector"
+      init-method="activate">
+    <!-- Broker host -->
+    <constructor-arg index="0" value="your.mqtt.broker.host" />
+    <!-- Root topic  -->
+    <constructor-arg index="1" value="/hcc/your_dz_instance" />
+    <!-- Reported entities -->
+    <constructor-arg index="2" type="java.util.Set">
+        <set>
+            <!-- Throw anything you want in here, if it is not supported,
+                 it will log a warning. And you want it supported,
+                 send a message to the forum, it's likely trivial to add -->
+                <ref bean="temperature_sensor-temp1" />
+                <ref bean="temperature_sensor-temp2" />
+                <ref bean="thermostat-temp1" />
+                <ref bean="thermostat-temp2" />
+                <ref bean="zone_controller-cpu" />
+                <ref bean="hvac_controller-server-room" />
+            </set>
+        </constructor-arg>
+    </bean> 
+```
