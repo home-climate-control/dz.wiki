@@ -1,7 +1,7 @@
 ## Prerequisites
 * [DZ is configured as an MQTT Publisher](https://github.com/home-climate-control/dz/wiki/HOWTO:-DZ-as-an-MQTT-Publisher);
 * [MQTT](https://www.home-assistant.io/integrations/mqtt/) is enabled in Home Assistant (HASS hereinafter);
-* If you just want Home Assistant to recognize DZ sensors:
+* If you just want HASS to recognize DZ sensors:
   * [MQTT Sensor](https://www.home-assistant.io/integrations/sensor.mqtt/) is enabled (see below);
 * If you want to expose DZ's thermostats to HASS and allow HASS to control them:
   * [MQTT Eventstream](https://www.home-assistant.io/integrations/mqtt_eventstream) is enabled in HASS (`publish_topic` is mandatory, `subscribe_topic` is irrelevant) (see below);
