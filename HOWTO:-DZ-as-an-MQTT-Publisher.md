@@ -8,7 +8,7 @@ MQTT configuration is similar to other DZ data sinks (Swing Console, JMX, HttpCo
     <!-- Broker host -->
     <constructor-arg index="0" value="your.mqtt.broker.host" />
     <!-- Root topic  -->
-    <constructor-arg index="1" value="/hcc/your_dz_instance" />
+    <constructor-arg index="1" value="your_dz_instance_name" />
     <!-- Reported entities -->
     <constructor-arg index="2" type="java.util.Set">
         <set>
@@ -25,3 +25,5 @@ MQTT configuration is similar to other DZ data sinks (Swing Console, JMX, HttpCo
         </constructor-arg>
     </bean> 
 ```
+
+It would be a good idea to form `your_dz_instance_name` in a hierarchical way to allow topic filtering. `/hcc/$instance/` works just fine.
