@@ -6,9 +6,9 @@ MQTT configuration is similar to other DZ data sinks (Swing Console, JMX, HttpCo
       class="net.sf.dz3.view.mqtt.v1.MqttConnector"
       init-method="activate">
     <!-- Broker host -->
-    <constructor-arg index="0" value="your.mqtt.broker.host" />
+    <constructor-arg index="0" value="${your_mqtt_broker_host}" />
     <!-- Root topic  -->
-    <constructor-arg index="1" value="your_dz_instance_name" />
+    <constructor-arg index="1" value="${your_dz_instance_name}" />
     <!-- Reported entities -->
     <constructor-arg index="2" type="java.util.Set">
         <set>
