@@ -1,3 +1,7 @@
+## Afterthought
+
+While this article was written to describe Home Assistant integration, it later has become clear that it's actually describing DZ MQTT API. A dedicated article on that topic is coming.
+
 ## Prerequisites
 * [DZ is configured as an MQTT Publisher](https://github.com/home-climate-control/dz/wiki/HOWTO:-DZ-as-an-MQTT-Publisher);
 * [MQTT](https://www.home-assistant.io/integrations/mqtt/) is enabled in Home Assistant (HASS hereinafter);
