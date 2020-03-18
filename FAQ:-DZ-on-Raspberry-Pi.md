@@ -19,6 +19,9 @@
 **Q:** Should I use Pi 2 or Pi 3B?  
 **A:** If you have Pi 2 already, use it. If you have Pi 3B already, use it and see if it overheats (unlikely). If you need to buy one and know you will not use it for anything other than running DZ, consider buying Pi 2 (less heat dissipation, smaller power supply). If you know you'll be experimenting, get a Pi 3B with an adequate power supply.
 
+**Q:** Should I use Pi 4B?  
+**A:** Only if you plan to be actively working on DZ development, or plan to run other services on it as well. It is an overkill for a long term dedicated DZ installation, and will generate more heat than you'd like.
+
 **Q:** How do I build DZ on Raspberry Pi?  
 **A:** Here is [HOWTO: Build DZ on Raspberry Pi](https://github.com/home-climate-control/dz/wiki/HOWTO%3A-Build-DZ-on-Raspberry-Pi).
 
