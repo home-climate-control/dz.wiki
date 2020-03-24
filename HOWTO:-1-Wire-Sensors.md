@@ -1,4 +1,4 @@
-Configuring 1-Wire sensors is similar to other factory based configurations ([MQTT](https://github.com/home-climate-control/dz/wiki/HOWT:-MQTT-Sensors) and XBee). Here's a working example:
+Configuring 1-Wire sensors is similar to other factory based configurations ([MQTT](https://github.com/home-climate-control/dz/wiki/HOWTO:-MQTT-Sensors) and XBee). Here's a working example:
 
 ```
 <!-- 1-Wire Device Factory -->
