@@ -30,6 +30,6 @@ Configuring XBee sensors is similar to other factory based configurations ([1-Wi
 ```
 ## Fair Warning
 
-At the time DZ first started considering wireless solutions, XBee was a sensible option - very little else existed. Today, XBee seems to be terribly overpriced for the value it delivers, and too complicated to get going. You probably want to consider more contemporary alternatives (see [MQTT Sensors](https://github.com/home-climate-control/dz/wiki/HOWTO:-MQTT-Sensors) and [hcc-ESP8266](https://github.com/home-climate-control/hcc-ESP8266)).
+At the time DZ first started considering wireless solutions, XBee was a sensible option - very little else existed. Today, XBee seems to be terribly overpriced for the value it delivers, and too complicated to get going. You probably want to consider more contemporary wireless alternatives (see [MQTT Sensors](https://github.com/home-climate-control/dz/wiki/HOWTO:-MQTT-Sensors) and [hcc-ESP8266](https://github.com/home-climate-control/hcc-ESP8266)).
 
 If the above paragraph didn't discourage you, feel free to proceed to [DZ XBee HOWTO](https://diy-zoning.blogspot.com/2010/07/dz-xbee-howto.html) - but you're on your own. If it breaks, you get to keep both pieces. You've been warned.
