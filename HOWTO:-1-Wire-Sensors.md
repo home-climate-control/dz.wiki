@@ -1,0 +1,16 @@
+Configuring 1-Wire sensors is similar to other factory based configurations ([MQTT](https://github.com/home-climate-control/dz/wiki/HOWT:-MQTT-Sensors) and XBee). Here's a working example:
+
+```
+<!-- 1-Wire Device Factory -->
+<bean id="onewire_device_factory"
+    class="net.sf.dz3.device.sensor.impl.onewire.OwapiDeviceFactory"
+    init-method="start">
+    <constructor-arg index="0" value="/dev/ttyUSB0" />
+    <constructor-arg index="1" value="regular" />
+</bean>
+
+<bean id="temperature_sensor-C700000044867B28" factory-bean="onewire_device_factory"
+    factory-method="getTemperatureSensor">
+    <constructor-arg value="C700000044867B28" />
+</bean>
+```
