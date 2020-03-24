@@ -37,3 +37,7 @@ Below is the JSON that DZ expects. mandatory fields are `entity_type=sensor`, `n
     "signature": "T289E0279A201039B"
 }
 ```
+
+## What's next?
+
+You might want to explore [hcc-ESP8266](https://github.com/home-climate-control/hcc-ESP8266).
