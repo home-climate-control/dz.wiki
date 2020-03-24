@@ -1,4 +1,4 @@
-Configuring MQTT sensors is similar to other factory based configurations ([1-Wire](https://github.com/home-climate-control/dz/wiki/HOWTO:-1-Wire-Sensors) and XBee). Here's a working example:
+Configuring MQTT sensors is similar to other factory based configurations ([1-Wire](https://github.com/home-climate-control/dz/wiki/HOWTO:-1-Wire-Sensors) and [XBee](https://github.com/home-climate-control/dz/wiki/HOWTO:-XBee-Sensors)). Here's a working example:
 
 ```
 <!-- MQTT Device Factory -->
