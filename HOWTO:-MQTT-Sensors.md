@@ -13,11 +13,6 @@ Configuring MQTT sensors is similar to other factory based configurations (1-Wir
     <constructor-arg index="2" value="/hcc/sensor" />
 </bean>
 
-<bean id="mqtt_sensor-28C06879A20003CE" factory-bean="mqtt-device-factory"
-    factory-method="getSensor">
-    <constructor-arg value="28C06879A20003CE" />
-</bean>
-
 <bean id="mqtt_sensor-289E0279A201039B" factory-bean="mqtt-device-factory"
     factory-method="getSensor">
     <constructor-arg value="289E0279A201039B" />
