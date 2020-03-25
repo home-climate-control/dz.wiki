@@ -1,4 +1,8 @@
-Configuring 1-Wire sensors is similar to other factory based configurations ([MQTT](https://github.com/home-climate-control/dz/wiki/HOWTO:-MQTT-Sensors) and [XBee](https://github.com/home-climate-control/dz/wiki/HOWTO:-XBee-Sensors)). Here's a working example:
+Configuring 1-Wire sensors is similar to other factory based configurations ([MQTT](https://github.com/home-climate-control/dz/wiki/HOWTO:-MQTT-Sensors) and [XBee](https://github.com/home-climate-control/dz/wiki/HOWTO:-XBee-Sensors)).
+
+## Serial 1-Wire Adapter
+
+Here's a working example:
 
 ```
 <!-- 1-Wire Device Factory -->
@@ -14,3 +18,7 @@ Configuring 1-Wire sensors is similar to other factory based configurations ([MQ
     <constructor-arg value="C700000044867B28" />
 </bean>
 ```
+
+## Raspberry Pi Native
+
+Coming up. Stay tuned.
