@@ -35,4 +35,4 @@ Below is the JSON that DZ expects. mandatory fields are `entity_type=sensor`, `n
 
 ## What's next?
 
-You might want to explore [hcc-ESP8266](https://github.com/home-climate-control/hcc-ESP8266).
+You might want to explore [hcc-esp8266](https://github.com/home-climate-control/hcc-esp8266).
