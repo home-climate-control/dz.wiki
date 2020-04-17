@@ -1,7 +1,7 @@
 Configuring MQTT sensors is similar to other factory based configurations ([1-Wire](https://github.com/home-climate-control/dz/wiki/HOWTO:-1-Wire-Sensors) and [XBee](https://github.com/home-climate-control/dz/wiki/HOWTO:-XBee-Sensors)). Here's a working example:
 
 ```
-<!-- MQTT Device Factory -->
+<!-- MQTT Device Factory. You can have more than one if you have several brokers. -->
 <bean id="mqtt-device-factory"
     class="net.sf.dz3.view.mqtt.v1.MqttDeviceFactory"
     destroy-method="powerOff">
