@@ -31,7 +31,7 @@ sensor:
     on_value:
         then:
             - mqtt.publish_json:
-                topic: /hcc/sensor
+                topic: /hcc/sensor/BC0000027CA43928
                 payload:
                     root["entity_type"] = "sensor";
                     root["name"] = "BC0000027CA43928";
@@ -50,6 +50,7 @@ sensor:
 - You definitely want `update_interval` to be more often than the default 60 seconds. 30 is fine, 10 is better, 5 is awesome.
 - You don't need to worry about `expire_after`, DZ keeps track of sensor readings itself.
 - See if you want any [sensor filters](https://www.esphome.io/components/sensor/index.html#sensor-filters) configured - you might, if you're using analog sensors, or need to calibrate your sensors.
+- DZ doesn't care about the topic much; all you need to do is to make sure that `topic` provided us a subtopic of the topic DZ listens on.
 
 ### Step 3. Configure DZ to consume MQTT sensors.
 
