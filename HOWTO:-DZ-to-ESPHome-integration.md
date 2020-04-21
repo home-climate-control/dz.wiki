@@ -37,7 +37,13 @@ sensor:
                     root["name"] = "BC0000027CA43928";
                     root["signature"] = "TBC0000027CA43928";
                     root["signal"] = id(BC0000027CA43928).state;
-                    root["device_id"] = "ESP8266-00E40CD";
+                    root["device_id"] = "ESP8266-00E470CD";
+
+mqtt:
+  broker: [ip-address]
+  topic_prefix: /esphome
+  log_topic: /esphome-log/00E470CD
+
 ```
 #### Notable details
 - JSON entries DZ absolutely requires to recognize the payload as coming from a [DZ Edge Device](https://github.com/home-climate-control/dz/issues/113) are:
