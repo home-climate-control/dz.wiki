@@ -81,7 +81,7 @@ Curiously, [MQTT HVAC](https://www.home-assistant.io/integrations/climate.mqtt) 
 
 DZ has from the very beginning been designed as a [multizone system](https://www.homeclimatecontrol.com/faq/temperature-zoning-and-climate-control#h.p_tjs44rqXagyY). Surprisingly, 20 years after its inception, this concept didn't get acknowledged by mainstream HVAC related projects, and even by many HVAC hardware manufacturers.
 
-Here's what DZ does not, and will not, expose at any integration to any system that does not specifically understand the concept of "multizone": mode switching. Here's why:
+DZ does not, and will not, expose mode switching (heat/cool) to to any system that does not specifically understand the concept of "multizone". Here's why:
 
 - Multizone systems (such as DZ) realize that several zones may be controlled by the same HVAC unit, whereas non-multizone aware systems (such as HASS) do not;
 - It would be awkward to allow HVAC units to be turned on or off with no regard to how other zones are commanding them at the moment;
