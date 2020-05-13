@@ -1,4 +1,4 @@
-MQTT configuration is similar to other DZ data sinks (Swing Console, JMX, HttpConnector, data loggers) - all you need to do is to add the connector bean to the configuration, and throw in the references to entities you want to publish status of via MQTT. Here's a working example:
+MQTT configuration is similar to other DZ data sinks (Swing Console, JMX, HttpConnector, [InfluxDB](https://github.com/home-climate-control/dz/wiki/HOWTO:-DZ-as-InfluxDB-Data-Source), data loggers) - all you need to do is to add the connector bean to the configuration, and throw in the references to entities you want to publish status of via MQTT. Here's a working example:
 
 ```
 <!-- MQTT Connector -->
