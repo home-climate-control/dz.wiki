@@ -1,3 +1,9 @@
+## Prerequisites
+
+[InfluxDB 1.8](https://docs.influxdata.com/influxdb/v1.8/about_the_project/releasenotes-changelog/) - there were reports about InfluxDB 2.0 being incompatible. It's still in beta, let's return to it when it is officially released.
+
+## Integration
+
 InfluxDB publisher configuration is similar to other DZ data sinks (Swing Console, JMX, HttpConnector, [MqttConnector](https://github.com/home-climate-control/dz/wiki/HOWTO:-DZ-as-an-MQTT-Publisher), data loggers) - all you need to do is to add the connector bean to the configuration, and throw in the references to entities you want to publish data streams to InfluxDB. Below is a working example. If you need an authenticated logger, just add username and password as two additional arguments. It is possible to have multiple instances of [InfluxDbLogger](https://github.com/home-climate-control/dz/blob/master/dz3-master/dz3-influxdb/src/main/java/net/sf/dz3/view/influxdb/v1/InfluxDbLogger.java) if you want to send streams to different InfluxDB instances, or if you want to group different entities under different data feed instance names.
 
 ```
