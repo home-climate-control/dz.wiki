@@ -1,3 +1,5 @@
+**NOTE:** this code is in `release-candidate` branch; execute `git checkout release-candidate && git pull && mvn install` to activate it.
+
 Configuring MQTT sensors is similar to other factory based configurations ([1-Wire](https://github.com/home-climate-control/dz/wiki/HOWTO:-1-Wire-Sensors) and [XBee](https://github.com/home-climate-control/dz/wiki/HOWTO:-XBee-Sensors)). Here's a working example:
 
 ```
