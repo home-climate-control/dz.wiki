@@ -12,7 +12,7 @@ From this moment on, the authorization will be available on the target system un
 
 ### Raspberry Pi
 
-Raspbian distributions up to Stretch used [Midori Browser](https://astian.org/en/midori-browser/) as a default - it doesn't work reliably with Google authentication. Replacing it with Chromium works:
+Even on a headless system, you can still run a browser either via VNC, or via SSH with X11 forwarding enabled (`ssh -X $host`). Raspbian distributions up to Stretch used [Midori Browser](https://astian.org/en/midori-browser/) as a default - it doesn't work reliably with Google authentication. Replacing it with Chromium works:
 
 ```
 sudo apt-get remove midori
