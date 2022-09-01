@@ -1,3 +1,5 @@
+**IMPORTANT: see [[Imperative vs. Reactive Code Base|Imperative-vs.-Reactive-Code-Base]]**
+
 ## Prerequisites
 
 [InfluxDB 1.8](https://docs.influxdata.com/influxdb/v1.8/about_the_project/releasenotes-changelog/) - there were reports about InfluxDB 2.0 being incompatible. It's still in beta, let's return to it when it is officially released.
