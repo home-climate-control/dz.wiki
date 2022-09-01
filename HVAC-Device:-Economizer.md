@@ -1,3 +1,5 @@
+**IMPORTANT: see [[Imperative vs. Reactive Code Base|Imperative-vs.-Reactive-Code-Base]]**
+
 # The General Idea
 
 The [Wikipedia article on economizers](https://en.wikipedia.org/wiki/Economizer) is a good starting point.
