@@ -1,3 +1,5 @@
+**IMPORTANT: see [[Imperative vs. Reactive Code Base|Imperative-vs.-Reactive-Code-Base]]**
+
 Configuring 1-Wire sensors is similar to other factory based configurations ([MQTT](https://github.com/home-climate-control/dz/wiki/HOWTO:-MQTT-Sensors) and [XBee](https://github.com/home-climate-control/dz/wiki/HOWTO:-XBee-Sensors)).
 
 ## Serial 1-Wire Adapter
