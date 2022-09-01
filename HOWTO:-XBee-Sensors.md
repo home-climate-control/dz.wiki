@@ -1,3 +1,5 @@
+**IMPORTANT: see [[Imperative vs. Reactive Code Base|Imperative-vs.-Reactive-Code-Base]]**
+
 Configuring XBee sensors is similar to other factory based configurations ([1-Wire](https://github.com/home-climate-control/dz/wiki/HOWTO:-1-Wire-Sensors) and [MQTT](https://github.com/home-climate-control/dz/wiki/HOWTO:-MQTT-Sensors)), though it's a bit more tricky. Here's a working example, the XBee has a [TMP36](https://www.analog.com/en/products/tmp36.html) analog sensor (another option is [LM34](http://www.ti.com/product/LM34)):
 
 ```
