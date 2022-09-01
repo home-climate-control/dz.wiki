@@ -1,0 +1,3 @@
+Unless otherwise indicated explicitly, Wiki pages here pertain to [last-imperative-maintenance](https://github.com/home-climate-control/dz/tree/last-imperative-maintenance) branch.
+
+[reactive](https://github.com/home-climate-control/dz/tree/reactive) configuration is much simpler, but is incompatible. Common sense Spring configuration (as described below) still applies there; if nothing makes sense, please complain loudly in [Home Climate Control User Forum](https://groups.google.com/g/home-climate-control).
