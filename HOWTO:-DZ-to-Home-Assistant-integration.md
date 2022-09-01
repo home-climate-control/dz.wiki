@@ -1,3 +1,5 @@
+**IMPORTANT: see [[Imperative vs. Reactive Code Base|Imperative-vs.-Reactive-Code-Base]]**
+
 ## Afterthought
 
 While this article was written to describe Home Assistant integration, it later has become clear that it's actually describing DZ MQTT API. A dedicated article on that topic is coming.
