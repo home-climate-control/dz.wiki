@@ -1,3 +1,5 @@
+**IMPORTANT: see [[Imperative vs. Reactive Code Base|Imperative-vs.-Reactive-Code-Base]]**
+
 ## Prerequisites
 
 - Working [ESPHome](https://esphome.io/) installation;
