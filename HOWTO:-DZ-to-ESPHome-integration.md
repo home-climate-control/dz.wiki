@@ -11,10 +11,37 @@
 
 ESPHome is well integrated with [Home Assistant](https://www.home-assistant.io/). If you do already use Home Assistant, you might find [[HOWTO: DZ to Home Assistant integration]] the most convenient route (thought it's not the lightest).
 
-## The Direct Way
+## The ESPHome way (simplest, currently preferred)
 
-### Step 1. Configure ESPHome [MQTT Client Component](https://www.esphome.io/components/mqtt.html).
-### Step 2. Configure sensors to send JSON payload over MQTT.
+### Step 1/2. Configure ESPHome [MQTT Client Component](https://www.esphome.io/components/mqtt.html) on your sensors.
+### Step 2/2. Configure ESPHome sensors in DZ configuration.
+
+Here's a working example:
+
+```
+  <!-- ESPHome MQTT Device Factory -->
+  <bean id="esphome-device-factory" class="net.sf.dz3.view.mqtt.v1.ESPHomeDeviceFactory" destroy-method="powerOff">
+    <!-- Broker host -->
+    <constructor-arg index="0" value="dz-house"/>
+    <!-- Root topic - publish -->
+    <constructor-arg index="1" value="/hcc/house"/>
+    <!-- Root topic - subscribe -->
+    <constructor-arg index="2" value="/esphome"/>
+  </bean>
+  <!-- ESPHome sensors -->
+  <bean id="esphome_sensor-kitchen-1wire-0" factory-bean="esphome-device-factory" factory-method="getSensor">
+    <constructor-arg value="kitchen-1wire-0"/>
+  </bean>
+```
+
+You're done, `esphome_sensor-kitchen-1wire-0` is the name of the sensor you can use from this point on.
+
+## The Long Way (useful elsewhere)
+
+This integration was implemented for generic MQTT producers before ESPHome was discovered. `ESPHomeDeviceFactory` made it obsolete for ESPHome integration, but it is still valid for generic MQTT devices, so it is retained here as an example.
+
+### Step 1/3. Configure ESPHome [MQTT Client Component](https://www.esphome.io/components/mqtt.html) on your sensors.
+### Step 2/3. Configure sensors to send JSON payload over MQTT.
 
 Here's a working example:
 
@@ -45,7 +72,6 @@ mqtt:
   broker: [ip-address]
   topic_prefix: /esphome
   log_topic: /esphome-log/00E470CD
-
 ```
 #### Notable details
 - JSON entries DZ absolutely requires to recognize the payload as coming from a [DZ Edge Device](https://github.com/home-climate-control/dz/issues/113) are:
@@ -60,6 +86,6 @@ mqtt:
 - See if you want any [sensor filters](https://www.esphome.io/components/sensor/index.html#sensor-filters) configured - you might, if you're using analog sensors, or need to calibrate your sensors.
 - DZ doesn't care about the topic much; all you need to do is to make sure that `topic` provided us a subtopic of the topic DZ listens on.
 
-### Step 3. Configure DZ to consume MQTT sensors.
+### Step 3/3. Configure DZ to consume MQTT sensors.
 
 Follow directions in [[HOWTO: MQTT Sensors]].
