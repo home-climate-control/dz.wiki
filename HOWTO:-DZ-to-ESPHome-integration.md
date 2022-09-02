@@ -21,7 +21,9 @@ Here's a working example for the [imperative](https://github.com/home-climate-co
 ```
   <!-- IMPERATIVE -->
   <!-- ESPHome MQTT Device Factory -->
-  <bean id="esphome-device-factory" class="net.sf.dz3.view.mqtt.v1.ESPHomeDeviceFactory" destroy-method="powerOff">
+  <bean id="esphome-device-factory"
+        class="net.sf.dz3.view.mqtt.v1.ESPHomeDeviceFactory"
+        destroy-method="powerOff">
     <!-- Broker host -->
     <constructor-arg index="0" value="dz-house"/>
     <!-- Root topic - publish -->
@@ -30,7 +32,9 @@ Here's a working example for the [imperative](https://github.com/home-climate-co
     <constructor-arg index="2" value="/esphome"/>
   </bean>
   <!-- ESPHome sensors -->
-  <bean id="esphome_sensor-kitchen-1wire-0" factory-bean="esphome-device-factory" factory-method="getSensor">
+  <bean id="esphome_sensor-kitchen-1wire-0"
+        factory-bean="esphome-device-factory"
+        factory-method="getSensor">
     <constructor-arg value="kitchen-1wire-0"/>
   </bean>
 ```
@@ -49,7 +53,9 @@ You're done, `esphome_sensor-kitchen-1wire-0` is the name of the sensor you can 
   </bean>
   <!-- Sensor Fluxes -->
   <!-- ESPHome -->
-  <bean id="sensor-flux-workshop-west-temperature" factory-bean="esphome-listener-dz-house" factory-method="getFlux">
+  <bean id="sensor-flux-workshop-west-temperature"
+        factory-bean="esphome-listener-dz-house"
+        factory-method="getFlux">
     <constructor-arg value="workshop-fallback-1wire-temperature"/>
   </bean>
 ```
