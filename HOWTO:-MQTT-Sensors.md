@@ -1,5 +1,11 @@
 **IMPORTANT: see [[Imperative vs. Reactive Code Base|Imperative-vs.-Reactive-Code-Base]]**
 
+## Before You Start
+
+Configuration below pertains to sensors conforming to [DZ Edge Device](https://github.com/home-climate-control/dz/issues/113) specification. If you're just starting, you probably want to use the [[ESPHome|HOWTO: DZ to ESPHome integration]] or [[Home Assistant|HOWTO: DZ to Home Assistant integration]] integration instead.
+
+## Configuration
+
 Configuring MQTT sensors is similar to other factory based configurations ([1-Wire](https://github.com/home-climate-control/dz/wiki/HOWTO:-1-Wire-Sensors) and [XBee](https://github.com/home-climate-control/dz/wiki/HOWTO:-XBee-Sensors)). Here's a working example:
 
 ```
