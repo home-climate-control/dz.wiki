@@ -16,9 +16,10 @@ ESPHome is well integrated with [Home Assistant](https://www.home-assistant.io/)
 ### Step 1/2. Configure ESPHome [MQTT Client Component](https://www.esphome.io/components/mqtt.html) on your sensors.
 ### Step 2/2. Configure ESPHome sensors in DZ configuration.
 
-Here's a working example:
+Here's a working example for the [imperative](https://github.com/home-climate-control/dz/tree/last-imperative-maintenance) branch:
 
 ```
+  <!-- IMPERATIVE -->
   <!-- ESPHome MQTT Device Factory -->
   <bean id="esphome-device-factory" class="net.sf.dz3.view.mqtt.v1.ESPHomeDeviceFactory" destroy-method="powerOff">
     <!-- Broker host -->
@@ -33,8 +34,25 @@ Here's a working example:
     <constructor-arg value="kitchen-1wire-0"/>
   </bean>
 ```
-
 You're done, `esphome_sensor-kitchen-1wire-0` is the name of the sensor you can use from this point on.
+
+[Reactive](https://github.com/home-climate-control/dz/tree/reactive) configuration is a bit different:
+```
+  <!-- REACTIVE -->
+  <!-- Factories -->
+  <!-- ESPHome MQTT listener -->
+  <bean id="esphome-listener-dz-house" class="net.sf.dz3r.device.esphome.v1.ESPHomeListener">
+    <!-- Broker host -->
+    <constructor-arg index="0" value="dz-house"/>
+    <!-- Root topic - subscribe -->
+    <constructor-arg index="1" value="/esphome"/>
+  </bean>
+  <!-- Sensor Fluxes -->
+  <!-- ESPHome -->
+  <bean id="sensor-flux-workshop-west-temperature" factory-bean="esphome-listener-dz-house" factory-method="getFlux">
+    <constructor-arg value="workshop-fallback-1wire-temperature"/>
+  </bean>
+```
 
 ## The Long Way (useful elsewhere)
 
