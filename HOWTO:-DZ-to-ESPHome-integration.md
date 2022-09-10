@@ -14,6 +14,7 @@ ESPHome is well integrated with [Home Assistant](https://www.home-assistant.io/)
 ## The ESPHome way (simplest, currently preferred)
 
 ### Step 1/2. Configure ESPHome [MQTT Client Component](https://www.esphome.io/components/mqtt.html) on your sensors.
+
 ### Step 2/2. Configure ESPHome sensors in DZ configuration.
 
 Here's a working example for the [imperative](https://github.com/home-climate-control/dz/tree/last-imperative-maintenance) branch:
@@ -81,6 +82,7 @@ sensor:
     resolution: 12
     accuracy_decimals: 4
     name: "test drive A"
+    retain: false
     on_value:
         then:
             - mqtt.publish_json:
@@ -104,6 +106,7 @@ mqtt:
   - signal
 - The rest are optional, but DZ will be able to make more sense out of the payload if they are present.
 - The name that gets passed to DZ is `root["name"]`, and not YAML `sensor/name` - that one goes to Home Assistant.
+- You want `retain: false` - ESPHome doesn't emit timestamps, and retained MQTT sensor readings are likely to be incorrect and throw consumers off (default is `retain: true`).
 - You definitely want `accuracy_decimals: 4`, the default value of 1 will degrade DZ control quality.
 - You definitely want `update_interval` to be more often than the default 60 seconds. 30 is fine, 10 is better, 5 is awesome.
 - You don't need to worry about `expire_after`, DZ keeps track of sensor readings itself.
