@@ -15,6 +15,8 @@ ESPHome is well integrated with [Home Assistant](https://www.home-assistant.io/)
 
 ### Step 1/2. Configure ESPHome [MQTT Client Component](https://www.esphome.io/components/mqtt.html) on your sensors.
 
+Heed the warnings in [Notable Details](#notable-details) section.
+
 ### Step 2/2. Configure ESPHome sensors in DZ configuration.
 
 Here's a working example for the [imperative](https://github.com/home-climate-control/dz/tree/last-imperative-maintenance) branch:
@@ -99,7 +101,7 @@ mqtt:
   topic_prefix: /esphome
   log_topic: /esphome-log/00E470CD
 ```
-#### Notable details
+#### Notable Details
 - JSON entries DZ absolutely requires to recognize the payload as coming from a [DZ Edge Device](https://github.com/home-climate-control/dz/issues/113) are:
   - entity_type = sensor
   - name
