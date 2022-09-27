@@ -15,7 +15,7 @@ ESPHome is well integrated with [Home Assistant](https://www.home-assistant.io/)
 
 ### Step 1/2. Configure ESPHome [MQTT Client Component](https://www.esphome.io/components/mqtt.html) on your sensors.
 
-Heed the warnings in [Notable Details](#notable-details) section.
+Heed the warnings in [Notable Details](#notable-details) section, and take a look at [[MQTT: Useful Tools, Bits and Pieces|MQTT:-Useful-Tools,-Bits-and-Pieces]].
 
 ### Step 2/2. Configure ESPHome sensors in DZ configuration.
 
