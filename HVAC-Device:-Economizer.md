@@ -4,6 +4,8 @@
 
 The [Wikipedia article on economizers](https://en.wikipedia.org/wiki/Economizer) is a good starting point.
 
+[Why Enthalpy Economizers Don't Work](https://www.cmfnh.com/documents/ASHRAE_Journal_QA.pdf) explains the role of humidity (though the title is a bit misleading).
+
 # DZ Implementation
 
 ## Definition
