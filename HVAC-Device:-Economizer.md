@@ -8,15 +8,23 @@ The [Wikipedia article on economizers](https://en.wikipedia.org/wiki/Economizer)
 
 # DZ Implementation
 
-## Definition
+## Terms and Definitions
 
+### Economizer
 An economizer is a device that will prevent the main HVAC device from switching on, and instead, turn itself on when conditions allow.
+
+### Changeover Delta
+A changeover delta is the difference between indoor and ambient temperature which causes the economizer to turn on when the indoor or ambient temperature changes in the direction the economizer is configured to operate.
+
+### Target Temperature
+A target temperature is the temperature which, when it is reached, causes the economizer to turn off.
 
 ## Operation
 
-The economizer is connected to a zone.
-* When the ambient temperature is more than `changeover delta` from the zone temperature, the economizer shuts off the HVAC and turns on.
-* When the zone temperature reaches the `target temperature`, the economizer turns off.
+The Economizer is connected to a Zone. Assuming the mode is set to cooling:
+* When the ambient temperature is above the zone temperature less `changeover delta` , the Economizer can't operate and normal HVAC operation is in effect.
+* When the ambient temperature drops more than `changeover delta` below the indoor temperature, the HVAC shuts off (if so configured) and the Economizer turns on.
+* When the zone temperature reaches the `target temperature`, the Economizer turns off.
 * Zone setpoint plays no role in economizer operation.
 
 ## Example (Cooling Mode)
