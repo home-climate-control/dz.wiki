@@ -1,3 +1,7 @@
+## Before you start
+
+This page describes the build process for the [deprecated version](https://github.com/home-climate-control/dz/tree/last-imperative-maintenance). It might be a good idea to [jump here](https://github.com/home-climate-control/dz/blob/reactive/docs/build/index.md).
+
 ## Prerequisites
 * See hardware requirements at [FAQ: DZ on Raspberry Pi](https://github.com/home-climate-control/dz/wiki/FAQ:-DZ-on-Raspberry-Pi).
 * 8GB SD card will be sufficient, though they're so cheap these days, you'd probably want to get a 16GB just for the peace of mind (update: 64GB seems to be the best bang for the buck as of 2019).
