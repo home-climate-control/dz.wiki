@@ -6,6 +6,9 @@ Right now, the best reference is [reactive branch configuration guide](https://g
 > ***NOTE:*** Everything below the line is obsolete and is pertains to [last-imperative-maintenance](https://github.com/home-climate-control/dz/tree/last-imperative-maintenance) branch. See the note at the top of this page.
 
 ---
+
+# Legacy
+
 ## DZ3 Configuration Guide
 For the crash course on DZ configuration, please refer to the official [DZ3 Configuration Guide](http://www.homeclimatecontrol.com/configuration-guide).
 
