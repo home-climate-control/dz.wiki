@@ -1,4 +1,1 @@
----
-layout: forward
-target: https://github.com/home-climate-control/dz/blob/reactive/docs/platform.md
----
+Please see [here](https://github.com/home-climate-control/dz/blob/reactive/docs/platform.md).
