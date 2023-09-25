@@ -6,8 +6,6 @@ This page describes a [deprecated version](https://github.com/home-climate-contr
 
 ---
 
-## Before You Start
-
 Configuration below pertains to sensors conforming to [DZ Edge Device](https://github.com/home-climate-control/dz/issues/113) specification. If you're just starting, you probably want to use the [[ESPHome|HOWTO: DZ to ESPHome integration]] or [[Home Assistant|HOWTO: DZ to Home Assistant integration]] integration instead. Also, take a look at [[MQTT: Useful Tools, Bits and Pieces|MQTT:-Useful-Tools,-Bits-and-Pieces]].
 
 ## Configuration
