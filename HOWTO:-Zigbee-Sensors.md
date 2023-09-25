@@ -1,5 +1,6 @@
-## Upcoming Changes
-[Issue #47](https://github.com/home-climate-control/dz/issues/47) has finally been fixed, along with massive lifecycle architecture changes. As a result, a fresh new YAML configuration is available, [with detailed documentation](https://github.com/home-climate-control/dz/blob/gh47/docs/index.md). [gh47 branch](https://github.com/home-climate-control/dz/tree/gh47) is about to be merged into [reactive](https://github.com/home-climate-control/dz/tree/reactive), then YAML becomes the official configuration language.
+## Before you start
+
+This page describes a [deprecated version](https://github.com/home-climate-control/dz/tree/last-imperative-maintenance). To find out how it is currently done, [jump here](https://github.com/home-climate-control/dz/blob/reactive/docs/configuration/mqtt.md).
 
 **IMPORTANT: see [[Imperative vs. Reactive Code Base|Imperative-vs.-Reactive-Code-Base]]**
 
