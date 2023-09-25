@@ -1,6 +1,6 @@
 ## Before you start
 
-This page describes the build process for the [deprecated version](https://github.com/home-climate-control/dz/tree/last-imperative-maintenance). It might be a good idea to [jump here](https://github.com/home-climate-control/dz/blob/reactive/docs/configuration/index.md).
+This page describes a [deprecated version](https://github.com/home-climate-control/dz/tree/last-imperative-maintenance). It might be a good idea to [jump here](https://github.com/home-climate-control/dz/blob/reactive/docs/configuration/index.md).
 
 **IMPORTANT: see [[Imperative vs. Reactive Code Base|Imperative-vs.-Reactive-Code-Base]]**
 
