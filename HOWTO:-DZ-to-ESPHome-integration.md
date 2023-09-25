@@ -1,3 +1,5 @@
+## Before you start
+
 This page describes a [deprecated version](https://github.com/home-climate-control/dz/tree/last-imperative-maintenance). To find out how it is currently done, [jump here](https://github.com/home-climate-control/dz/blob/reactive/docs/configuration/esphome.md).
 
 **IMPORTANT: see [[Imperative vs. Reactive Code Base|Imperative-vs.-Reactive-Code-Base]]**
