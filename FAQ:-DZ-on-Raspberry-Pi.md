@@ -1,3 +1,9 @@
+## Before you start
+
+This page describes a [deprecated version](https://github.com/home-climate-control/dz/tree/last-imperative-maintenance). To find out what is going on now, [jump here](https://github.com/home-climate-control/dz/blob/reactive/docs/index.md).
+
+## FAQ
+
 **Q:** Will DZ run on Raspberry Pi Model A?  
 **A:** Haven't tried, probably no.
 
