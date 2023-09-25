@@ -1,3 +1,8 @@
+## Configuration
+To find out how to configure this integration, [jump here](https://github.com/home-climate-control/dz/blob/reactive/docs/configuration/schedule.md#google-calendar).
+
+## Technicalities
+
 [Google Calendar v3 API authentication](https://developers.google.com/google-apps/calendar/auth) requires you to start a browser on `localhost`, and make a callback request to an HTTP server it runs. Sometimes, it is not possible to start a browser on a headless system - either it is not powerful enough, or there's simply no X (and it is not yet known which of command line browsers is able to handle the Javascript on authentication callback pages, `lynx` is sure unable to do so).
 
 ## Workaround
