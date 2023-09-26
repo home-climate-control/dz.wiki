@@ -1,6 +1,6 @@
 ## Before you start
 
-This page describes a [deprecated version](https://github.com/home-climate-control/dz/tree/last-imperative-maintenance). To find out what is going on now, [jump here](https://github.com/home-climate-control/dz/blob/reactive/docs/index.md).
+This page describes [legacy code](https://github.com/home-climate-control/dz/tree/last-imperative-maintenance). To find out what is going on now, [jump here](https://github.com/home-climate-control/dz/tree/master/docs/index.md).
 
 ## FAQ
 
