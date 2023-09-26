@@ -1,6 +1,6 @@
 ## Before you start
 
-This page describes the build process for the [deprecated version](https://github.com/home-climate-control/dz/tree/last-imperative-maintenance). It might be a good idea to [jump here](https://github.com/home-climate-control/dz/blob/reactive/docs/build/index.md).
+This page describes the build process for the [legacy code](https://github.com/home-climate-control/dz/tree/last-imperative-maintenance). It might be a good idea to [jump here](https://github.com/home-climate-control/dz/tree/master/docs/build/index.md).
 
 ## Prerequisites
 * See hardware requirements at [FAQ: DZ on Raspberry Pi](https://github.com/home-climate-control/dz/wiki/FAQ:-DZ-on-Raspberry-Pi).
