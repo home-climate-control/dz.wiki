@@ -1,17 +1,15 @@
-**IMPORTANT: see [[Imperative vs. Reactive Code Base|Imperative-vs.-Reactive-Code-Base]]**
-
 # The General Idea
 
 The [Wikipedia article on economizers](https://en.wikipedia.org/wiki/Economizer) is a good starting point.
 
-[Why Enthalpy Economizers Don't Work](https://www.cmfnh.com/documents/ASHRAE_Journal_QA.pdf) explains the role of humidity (though the title is a bit misleading).
+[Why Enthalpy Economizers Don't Work](https://www.cmfnh.com/documents/ASHRAE_Journal_QA.pdf) explains the role of humidity (though the title is a bit misleading). If that link doesn't work, [try this](https://frozenlock.files.wordpress.com/2011/11/why-enthalpy-economizers-dont-work-taylor-cheng.pdf).
 
-# DZ Implementation
+# HCC Implementation
 
 ## Terms and Definitions
 
 ### Economizer
-An economizer is a device that will prevent the main HVAC device from switching on, and instead, turn itself on when conditions allow.
+An economizer is a device that will prevent the main HVAC device from switching on, and instead, turn itself on when conditions allow. Alternatively, it may work alongside the HVAC device to improve operational efficiency.
 
 ### Changeover Delta
 A changeover delta is the difference between indoor and ambient temperature which causes the economizer to turn on when the indoor or ambient temperature changes in the direction the economizer is configured to operate.
@@ -36,4 +34,4 @@ The Economizer is connected to a Zone. Assuming the mode is set to cooling:
 
 ## Configuration
 
-Stay tuned.
+Please see [home-climate-control.zones.${id}.economizer](https://github.com/home-climate-control/dz/tree/master/docs/configuration/zones.md#economizer) for the actual configuration.
