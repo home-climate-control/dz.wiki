@@ -1,3 +1,11 @@
+## Before you start
+
+This page uses [legacy code](https://github.com/home-climate-control/dz/tree/last-imperative-maintenance) syntax. Current configuration is [significantly simpler](https://github.com/home-climate-control/dz/tree/master/docs/configuration/zones.md#controller), but the concepts described are the same. This page will be moved into the code base shortly.
+
+**IMPORTANT: see [[Current vs. Legacy Code Base]]**
+
+---
+
 # Introduction
 
 Your average thermostat rarely, if ever, gives you fine tuning options (except maybe [hysteresis](http://diy-zoning.blogspot.com/2007/07/rite-temp-gpmg8085c-informal-review.html hysteresis)). DZ thermostat is based on a [PID controller](http://en.wikipedia.org/wiki/PID_controller) with [windup](http://en.wikipedia.org/wiki/Integral_windup) protection.
@@ -17,7 +25,7 @@ Looks like this (see [Configuration Guide](http://www.homeclimatecontrol.com/con
       <constructor-arg index="2" value="0.0000002"/>
       <!-- D, careful with it -->
       <constructor-arg index="3" value="0"/>
-      <!-- Saturation limit, 3 is a reasonable default -->
+      <!-- Saturation limit, 1.1 is a reasonable default -->
       <constructor-arg index="4" value="3"/>
     </bean>
 
@@ -44,4 +52,4 @@ If your HVAC unit is stopped for extended periods of time (this happens mostly i
 # Magnitude of change
 
  * Sane values of `P` seem to lie between 0.25 and 10
- * Start with default value for `I` (above) and multiply or divide it by 10 to get the next candidate for consideration. Did I mention **be careful**?
+ * Start with default value for `I` (above) and multiply or divide it by 10 to get the next candidate for consideration. Did I mention **be careful**? Also, [having the telemetry enabled](https://github.com/home-climate-control/dz/tree/master/docs/configuration/influx.md) simplifies things a lot, one picture is better than a thousand words.
