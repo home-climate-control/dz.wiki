@@ -14,7 +14,7 @@ Supported actuators: anything based on servo controllers, pure A/C, heat pumps, 
 
 Main project site is located at http://www.homeclimatecontrol.com/
 
-Everything else is [right here](https://github.com/home-climate-control/dz/tree/reactive#readme).
+Everything else is [right here](https://github.com/home-climate-control/dz/#readme).
 
 ---
 [^1]: temporarily available only in the [legacy branch](https://github.com/home-climate-control/dz/tree/last-imperative-maintenance)
