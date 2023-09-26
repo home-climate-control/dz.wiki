@@ -1,5 +1,5 @@
 ## Configuration
-To find out how to configure this integration, [jump here](https://github.com/home-climate-control/dz/blob/reactive/docs/configuration/schedule.md#google-calendar).
+To find out how to configure this integration, [jump here](https://github.com/home-climate-control/dz/tree/master/docs/configuration/schedule.md#google-calendar).
 
 ## Technicalities
 
