@@ -1,4 +1,8 @@
-**IMPORTANT: see [[Imperative vs. Reactive Code Base|Imperative-vs.-Reactive-Code-Base]]**
+## Before you start
+
+This page describes [legacy code](https://github.com/home-climate-control/dz/tree/last-imperative-maintenance). It might be a good idea to [jump here](https://github.com/home-climate-control/dz/tree/master/docs/configuration/index.md).
+
+**IMPORTANT: see [[Current vs. Legacy Code Base]]**
 
 ## Afterthought
 
