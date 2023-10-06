@@ -1,6 +1,6 @@
 ## Before you start
 
-This page describes [deprecated version](https://github.com/home-climate-control/dz/tree/last-imperative-maintenance). To find out how it is currently done, [jump here](https://github.com/home-climate-control/dz/tree/master/docs/configuration/influx.md).
+This page describes [legacy code](https://github.com/home-climate-control/dz/tree/last-imperative-maintenance). To find out how it is currently done, [jump here](https://github.com/home-climate-control/dz/tree/master/docs/configuration/influx.md).
 
 **IMPORTANT: see [[Current vs. Legacy Code Base]]**
 
