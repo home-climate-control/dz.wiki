@@ -1,9 +1,8 @@
 ## Before you start
 
-This page describes [legacy code](https://github.com/home-climate-control/dz/tree/last-imperative-maintenance). It might be a good idea to [jump here](https://github.com/home-climate-control/dz/blob/gh286-ha/docs/configuration/home-assistant.md) (work in progress).
+This page describes [legacy code](https://github.com/home-climate-control/dz/tree/last-imperative-maintenance). It might be a good idea to [jump here](https://github.com/home-climate-control/dz/tree/dev/docs/configuration/home-assistant.md).
 
 * **IMPORTANT: see [[Current vs. Legacy Code Base]]**
-* See also: [Provide Home Assistant Climate integration #286 ](https://github.com/home-climate-control/dz/issues/286)
 
 ## Prerequisites
 * [DZ is configured as an MQTT Publisher](https://github.com/home-climate-control/dz/wiki/HOWTO:-DZ-as-an-MQTT-Publisher);
