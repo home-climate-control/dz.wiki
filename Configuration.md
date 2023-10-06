@@ -1,13 +1,14 @@
-**IMPORTANT: see [[Imperative vs. Reactive Code Base|Imperative-vs.-Reactive-Code-Base]]**
+**IMPORTANT: see [[Current vs. Legacy Code Base]]**
 
 # Current Configuration Reference
-Right now, the best reference is [reactive branch configuration guide](https://github.com/home-climate-control/dz/tree/reactive/docs/configuration/index.md). Eventually, it will be moved to [the root](https://github.com/home-climate-control/dz/docs/configuration/index.md), then this message (along with the rest of this article) will be gone.
+To prevent bit rot, configuration guide is provided at [./docs/configuration/index.md](https://github.com/home-climate-control/dz/tree/master/docs/configuration/index.md) in each development branch.
 
-> ***NOTE:*** Everything below the line is obsolete and is pertains to [last-imperative-maintenance](https://github.com/home-climate-control/dz/tree/last-imperative-maintenance) branch. See the note at the top of this page.
 
 ---
 
 # Legacy
+
+Everything below is obsolete and is pertains to [last-imperative-maintenance](https://github.com/home-climate-control/dz/tree/last-imperative-maintenance) branch. See the note at the top of this page.
 
 ## DZ3 Configuration Guide
 For the crash course on DZ configuration, please refer to the official [DZ3 Configuration Guide](http://www.homeclimatecontrol.com/configuration-guide).
