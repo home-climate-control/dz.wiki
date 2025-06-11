@@ -1,9 +1,3 @@
-## Before you start
-
-This page uses [legacy code](https://github.com/home-climate-control/dz/tree/last-imperative-maintenance) syntax. Current configuration is [significantly simpler](https://github.com/home-climate-control/dz/tree/master/docs/configuration/zones.md#controller), but the concepts described are the same. This page will be moved into the code base shortly.
-
-**IMPORTANT: see [[Current vs. Legacy Code Base]]**
-
 ---
 
 # Introduction
@@ -14,20 +8,19 @@ PID controller tuning is not as simple as it may seem ([ google it up](http://ww
 
 # PID Controller Configuration XML Tag
 
-Looks like this (see [Configuration Guide](http://www.homeclimatecontrol.com/configuration-guide) for details):
+Looks like this (see [zone configuration](https://github.com/home-climate-control/dz/blob/master/docs/configuration/zones.md) for details):
 
-    <bean id="pid_controller-6500000055FF1A26" class="net.sf.dz3.controller.pid.SimplePidController">
-      <!-- Setpoint (all configuration values are in SI Units only) -->
-      <constructor-arg index="0" value="20.5"/>
-      <!-- P -->
-      <constructor-arg index="1" value="1"/>
-      <!-- I -->
-      <constructor-arg index="2" value="0.0000002"/>
-      <!-- D, careful with it -->
-      <constructor-arg index="3" value="0"/>
-      <!-- Saturation limit, 1.1 is a reasonable default -->
-      <constructor-arg index="4" value="3"/>
-    </bean>
+```yaml
+  zones:
+    - id: &bedroom-master bedroom-master
+      name: Master Bedroom
+      controller:
+        p: 0.7
+        i: 0.000002
+        limit: 1.1
+      settings:
+        setpoint: 25
+```
 
 # Heating vs Cooling
 
@@ -37,7 +30,7 @@ This one is simple.
 
 # Hysteresis, a.k.a. Temperature Swing
 
- * Decrease `P` to make the swing wider. This is good for your unit (less start/stops = longer unit ilfe, higher runtime = higher efficiency), but bad for comfort.
+ * Decrease `P` to make the swing wider. This is good for your unit (less start/stops = longer unit life, higher runtime = higher efficiency), but bad for comfort.
  * Increase `P` to make the swing narrower. Bad for your unit, good for your comfort. Remember, though, **the price is high** - your unit life, and, even more importantly, your electric bill (due to less efficient operation (see [HVAC short cycling](http://www.google.com/search?q=hvac+short+cycling))).
 
 # Size Does Matter
