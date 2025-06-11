@@ -1,1 +1,0 @@
-Moved [here](https://github.com/home-climate-control/dz/blob/last-imperative-maintenance/docs/faq.md).
