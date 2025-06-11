@@ -48,3 +48,5 @@ Below is the JSON that DZ expects. mandatory fields are `entity_type=sensor`, `n
 ## What's next?
 
 You might want to explore [hcc-esp32](https://github.com/home-climate-control/hcc-esp32) if you're feeling adventurous. Or, rather, [[ESPHome|HOWTO: DZ to ESPHome integration]], or, as a last resort, [[Home Assistant|HOWTO: DZ to Home Assistant integration]] integrations.
+
+<technical note: ported; will be deleted soon>
