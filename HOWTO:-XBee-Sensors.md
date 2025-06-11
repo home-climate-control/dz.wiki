@@ -47,3 +47,5 @@ If the above paragraph didn't discourage you, feel free to proceed to [DZ XBee H
 Getting new and shiny ESP* devices, with their capabilities far superior to XBee, feels good, however - relying on them, at least in their WiFi incarnation, introduces a single point of failure to your whole installation. 
 
 So, if you're considering hardening your installation and XBee is an option you're willing to entertain, [throw in your vote on DZ forum](https://groups.google.com/group/home-climate-control) - that's a good chance to have this document made up-to-date and usable.
+
+<technical note: ported; will be deleted soon>
