@@ -8,7 +8,7 @@ This page uses [legacy code](https://github.com/home-climate-control/dz/tree/las
 
 # Introduction
 
-Your average thermostat rarely, if ever, gives you fine tuning options (except maybe [hysteresis](http://diy-zoning.blogspot.com/2007/07/rite-temp-gpmg8085c-informal-review.html hysteresis)). DZ thermostat is based on a [PID controller](http://en.wikipedia.org/wiki/PID_controller) with [windup](http://en.wikipedia.org/wiki/Integral_windup) protection.
+Your average thermostat rarely, if ever, gives you fine tuning options (except maybe [hysteresis](http://diy-zoning.blogspot.com/2007/07/rite-temp-gpmg8085c-informal-review.html)). DZ thermostat is based on a [PID controller](http://en.wikipedia.org/wiki/PID_controller) with [windup](http://en.wikipedia.org/wiki/Integral_windup) protection.
 
 PID controller tuning is not as simple as it may seem ([ google it up](http://www.google.com/search?q=PID+controller+tuning) if you doubt). Whereas DZ PID controller can be tuned up according to classical PID tuning tutorials, there are some concepts understandable to non-geeks.
 
