@@ -47,3 +47,5 @@ It would be a good idea to form `${your_dz_instance_name}` in a hierarchical way
 ## What's next?
 
 You might want to explore [DZ to Home Assistant integration](https://github.com/home-climate-control/dz/wiki/HOWTO:-DZ-to-Home-Assistant-integration), and [HOWTO: MQTT Sensors](https://github.com/home-climate-control/dz/wiki/HOWTO:-MQTT-Sensors).
+
+<technical note: ported; will be deleted soon>
