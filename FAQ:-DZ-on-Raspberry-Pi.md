@@ -57,3 +57,5 @@ This page describes [legacy code](https://github.com/home-climate-control/dz/tre
 
 **Q:** Which Raspbian version should I use to run DZ?  
 **A:** Run it on whatever you currently have. If you don't have anything or are creating a new image, Stretch Lite is the best choice if you have previous UNIX/Raspbian experience, and Stretch Desktop is the best choice if you don't.
+
+<technical note: ported; will be deleted soon>
