@@ -40,3 +40,5 @@ InfluxDB publisher configuration is similar to other DZ data sinks (Swing Consol
   <constructor-arg index="2" type="java.lang.String" value="http://influxdb.house.local:8086/"/>
 </bean>
 ```
+
+<technical note: ported; will be deleted soon>
