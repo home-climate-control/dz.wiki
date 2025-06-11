@@ -30,3 +30,5 @@ Here's a working example:
 ## Raspberry Pi Native
 
 Coming up. Stay tuned.
+
+<technical note: ported; will be deleted soon>
