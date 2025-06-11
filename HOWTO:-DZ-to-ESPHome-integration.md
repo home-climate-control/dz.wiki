@@ -124,3 +124,5 @@ mqtt:
 ### Step 3/3. Configure DZ to consume MQTT sensors.
 
 Follow directions in [[HOWTO: MQTT Sensors]].
+
+<technical note: ported; will be deleted soon>
