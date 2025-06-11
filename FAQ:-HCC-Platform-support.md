@@ -1,1 +1,1 @@
-Please see [here](https://github.com/home-climate-control/dz/tree/master/docs/platform.md).
+Moved [here](https://github.com/home-climate-control/dz/tree/master/docs/platform.md).
