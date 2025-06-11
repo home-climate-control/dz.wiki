@@ -90,3 +90,5 @@ DZ does not, and will not, expose mode switching (heat/cool) to any system that 
 - It would be somewhere between awkward and catastrophic to issue a mode change command to just one zone, or, even worse, issued different mode commands to different zones served by the same HVAC unit.
 
 Until this restriction is lifted, the only things Home Assistant (and others) will be allowed to control would be just single thermostat properties.
+
+<technical note: ported; will be deleted soon>
