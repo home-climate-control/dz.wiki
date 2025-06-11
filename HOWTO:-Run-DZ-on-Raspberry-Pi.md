@@ -79,3 +79,5 @@ Logs can take a lot of space, especially with debug enabled. Add the [pack-and-c
 ## Need help?
 
 There's a lot of people that are already using DZ and will be willing to help at [Home Climate Control forum](https://groups.google.com/forum/#!forum/home-climate-control).
+
+<technical note: ported; will be deleted soon>
